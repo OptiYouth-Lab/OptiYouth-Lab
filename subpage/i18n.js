@@ -33,6 +33,25 @@ const i18nData = {
         },
         btnOrigin: { zh: '了解起源', en: 'Our Origin' },
         btnComp: { zh: '查看竞赛成果', en: 'Competition Achievements' },
+        btnJoin: { zh: '加入我们', en: 'Join Us' },
+        news: {
+            heading: { zh: '最新动态', en: 'Latest News' },
+            rhinoTitle: { zh: '收录腾讯犀牛鸟获奖证书', en: 'Tencent Rhino-Bird certificate added' },
+            rhinoDesc: {
+                zh: '陈佳乐获 2026 腾讯犀牛鸟开源人才培养计划优秀学生证书。',
+                en: 'Jiale Chen received an Outstanding Student Certificate in the 2026 Tencent Rhino-Bird program.'
+            },
+            solverTitle: { zh: 'SolverChallenge26 全国总决赛', en: 'SolverChallenge26 national finals' },
+            solverDesc: {
+                zh: '青海大学绿色算力虚拟班三支队伍获奖，详见校方报道。',
+                en: 'Three teams from Qinghai University’s Green Computing Virtual Class earned awards. Read the university report.'
+            },
+            gwbpTitle: { zh: 'GWBP 论文在线发表', en: 'GWBP paper published online' },
+            gwbpDesc: {
+                zh: 'Euro-Par 2026 图像重建成果，介绍加权反投影的 GPU 加速。',
+                en: 'The Euro-Par 2026 paper presents GPU acceleration for weighted back-projection in image reconstruction.'
+            }
+        },
         cardHpc: { zh: 'HPC', en: 'HPC' },
         cardHpcSub: { zh: '并行 · 可扩展 · 高效', en: 'Parallel · Scalable · Efficient' },
         cardMiddleItems: [
@@ -158,6 +177,8 @@ member: {
     direction: {
         enTitle: { zh: 'RESEARCH DIRECTIONS', en: 'RESEARCH DIRECTIONS' },
         title: { zh: '团队研究方向', en: 'Research Directions' },
+        panaLink: { zh: '查看 PANA 成果', en: 'View PANA' },
+        gwbpLink: { zh: '查看 GWBP 成果', en: 'View GWBP' },
         card1Title: { zh: '稀疏数值计算性能优化', en: 'Sparse Numerical Computing Optimization' },
         card1Desc: {
             zh: '面向 SpMV、迭代求解器、稀疏矩阵存储格式与负载均衡等问题，研究数据布局、SIMD、多核并行与运行时自适应优化方法。',
@@ -184,6 +205,9 @@ member: {
     research: {
         title: { zh: '科研项目与学术成果', en: 'Research Projects & Publications' },
         subDesc: { zh: '重点项目和代表性论文', en: 'Key Projects and Representative Papers' },
+        paperLink: { zh: '论文 DOI', en: 'Paper DOI' },
+        codeLink: { zh: '源代码', en: 'Source Code' },
+        runLink: { zh: '运行说明', en: 'Build and Run' },
         projectsLabel: { zh: 'PROJECTS', en: 'PROJECTS' },
         projectsTitle: { zh: '科研项目', en: 'Research Projects' },
         projectsDesc: {

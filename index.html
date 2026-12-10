@@ -79,7 +79,8 @@
 
         .hero-wrap {
             position: relative;
-            min-height: 92vh;
+            min-height: min(78vh, 720px);
+            overflow: hidden;
             display: flex;
             align-items: center;
             padding: 0 60px;
@@ -169,21 +170,27 @@
             margin-bottom: 40px;
         }
         /* 跳转按钮 */
-        .btn-group a {
-            text-decoration: none;
-            font-size: 16px;
-            padding: 15px 34px;
-            border-radius: 999px;
-            margin-right: 14px;
-            display: inline-block;
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
-        .btn-origin {
+        .btn-group a {
+            display: inline-block;
+            padding: 14px 24px;
+            border-radius: 999px;
+            font-size: 16px;
+            text-decoration: none;
+        }
+
+        .btn-join {
             background: #f8cf6e;
             color: #041732;
             font-weight: bold;
         }
 
+        .btn-origin,
         .btn-comp {
             background: rgba(255,255,255,0.11);
             border: 1px solid rgba(255,255,255,0.3);
@@ -401,7 +408,7 @@
     .left-content h1 { font-size: 42px !important; }
     .left-content h2 { font-size: 20px !important; }
     .left-content p { max-width: 100% !important; font-size: 15px !important; }
-    .btn-group a { margin-bottom: 10px; }
+    .btn-group { justify-content: center; }
     .right-cards-group {
         position: relative !important;
         left: 0 !important;
@@ -426,6 +433,79 @@
     .left-content h2 { font-size: 18px !important; }
     .hero-wrap { padding: 30px 18px 50px !important; }
 }
+
+        .home-news {
+            width: min(92%, 1280px);
+            margin: 0 auto;
+            padding: 32px 0 44px;
+            border-top: 1px solid rgba(198, 224, 255, 0.2);
+        }
+
+        .home-news h2 {
+            font-size: clamp(1.6rem, 3vw, 2rem);
+            margin-bottom: 20px;
+        }
+
+        .home-news-list {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            list-style: none;
+        }
+
+        .home-news-card {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            height: 100%;
+            padding: 22px;
+            border: 1px solid rgba(198, 224, 255, 0.23);
+            border-radius: 14px;
+            background: rgba(130, 190, 240, 0.11);
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .home-news-card:hover {
+            border-color: #f8cf6e;
+            background: rgba(130, 190, 240, 0.18);
+        }
+
+        .home-news-card:focus-visible,
+        .btn-group a:focus-visible {
+            outline: 2px solid #f8cf6e;
+            outline-offset: 4px;
+        }
+
+        .home-news-meta {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            color: #c6e0ff;
+            font-size: 14px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .home-news-meta span {
+            color: #f8cf6e;
+        }
+
+        .home-news-card h3 {
+            font-size: 18px;
+            line-height: 1.4;
+        }
+
+        .home-news-card p {
+            color: #d6e6f8;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 800px) {
+            .home-news-list {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
 </style>
 </head>
 <body>
@@ -477,6 +557,7 @@
             <h2 data-i18n="index.heroSub">面向稀疏计算、类脑计算、HPC/AI应用软件性能优化的团队</h2>
             <p data-i18n="index.heroDesc">我们以国家级科研项目、高质量学术论文和学科竞赛为牵引，聚焦稀疏数值计算、HPC/AI应用软件、类脑芯片软件栈与大模型推理引擎优化，培养能够解决真实系统性能问题的青年人才。</p>
             <div class="btn-group">
+                <a class="btn-join" href="subpage/subpages/building.html" data-i18n="index.btnJoin">加入我们</a>
                 <a class="btn-origin" href="subpage/subpages/overview.html" data-i18n="index.btnOrigin">了解起源</a>
                 <a class="btn-comp" href="subpage/subpages/competition.html" data-i18n="index.btnComp">查看竞赛成果</a>
             </div>
@@ -505,6 +586,42 @@
                 <p data-i18n="index.cardBottomSub">新型计算范式</p>
             </div>
         </div>
+    </section>
+
+    <section class="home-news" aria-labelledby="home-news-heading">
+        <h2 id="home-news-heading" data-i18n="index.news.heading">最新动态</h2>
+        <ul class="home-news-list">
+            <li>
+                <a class="home-news-card" href="subpage/subpages/competition.html#tencent-rhino-bird-2026">
+                    <div class="home-news-meta">
+                        <time datetime="2026-12-10">2026-12-10</time>
+                        <span aria-hidden="true">→</span>
+                    </div>
+                    <h3 data-i18n="index.news.rhinoTitle">收录腾讯犀牛鸟获奖证书</h3>
+                    <p data-i18n="index.news.rhinoDesc">陈佳乐获 2026 腾讯犀牛鸟开源人才培养计划优秀学生证书。</p>
+                </a>
+            </li>
+            <li>
+                <a class="home-news-card" href="https://cs.qhu.edu.cn/xkjs/8426abde8c834fdea4fecb191fbc0e27.htm" target="_blank" rel="noopener noreferrer">
+                    <div class="home-news-meta">
+                        <time datetime="2026-12-01">2026-12-01</time>
+                        <span aria-hidden="true">↗</span>
+                    </div>
+                    <h3 data-i18n="index.news.solverTitle">SolverChallenge26 全国总决赛</h3>
+                    <p data-i18n="index.news.solverDesc">青海大学绿色算力虚拟班三支队伍获奖，详见校方报道。</p>
+                </a>
+            </li>
+            <li>
+                <a class="home-news-card" href="subpage/subpages/research.html#gwbp">
+                    <div class="home-news-meta">
+                        <time datetime="2026-08-15">2026-08-15</time>
+                        <span aria-hidden="true">→</span>
+                    </div>
+                    <h3 data-i18n="index.news.gwbpTitle">GWBP 论文在线发表</h3>
+                    <p data-i18n="index.news.gwbpDesc">Euro-Par 2026 图像重建成果，介绍加权反投影的 GPU 加速。</p>
+                </a>
+            </li>
+        </ul>
     </section>
 
     <footer style="padding:30px 60px;opacity:0.7;font-size:14px;">
