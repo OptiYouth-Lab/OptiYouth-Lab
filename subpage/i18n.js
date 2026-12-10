@@ -276,7 +276,6 @@ competition: {
     teamLabel: { zh: '参赛队伍', en: 'Team' },
     advisorLabel: { zh: '指导老师', en: 'Advisor' },
     membersLabel: { zh: '参赛队员', en: 'Members' },
-    recipientLabel: { zh: '获奖人', en: 'Recipient' },
     outstandingStudentCertificate: { zh: '优秀学生证书', en: 'Outstanding Student Certificate' },
     teamName: { zh: '优化少年', en: 'OptiYouth' },
     names: {
