@@ -388,6 +388,7 @@ function setLanguage(lang) {
 }
 
 function updateUI() {
+    document.documentElement.lang = currentLang === 'en' ? 'en' : 'zh-CN';
     // 遍历所有带有 data-i18n 属性的元素
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
