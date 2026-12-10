@@ -276,6 +276,8 @@ competition: {
     teamLabel: { zh: '参赛队伍', en: 'Team' },
     advisorLabel: { zh: '指导老师', en: 'Advisor' },
     membersLabel: { zh: '参赛队员', en: 'Members' },
+    recipientLabel: { zh: '获奖人', en: 'Recipient' },
+    outstandingStudentCertificate: { zh: '优秀学生证书', en: 'Outstanding Student Certificate' },
     teamName: { zh: '优化少年', en: 'OptiYouth' },
     names: {
         liyifan: { zh: '李一帆', en: 'Yifan Li' },
@@ -286,6 +288,7 @@ competition: {
     match: {
         huawei2026: { zh: '华为ICT大赛中国总决赛', en: 'Huawei ICT Competition China Finals' },
         ccf2026: { zh: '第三届CCF算力网系统与应用大赛', en: '3rd CCF Computing Power Network Systems and Applications Competition' },
+        tencentRhinoBird2026: { zh: '2026腾讯犀牛鸟开源人才培养计划', en: '2026 Tencent Rhino-Bird Open Source Talent Development Program' },
         solver2025: { zh: '第四届 SolverChallenge 全国稀疏线性解法器性能优化与算法竞赛', en: '4th SolverChallenge: Sparse Linear Solver Performance Optimization and Algorithm Competition' },
         asc2025: { zh: '世界大学生超级计算机竞赛', en: 'ASC Student Supercomputer Challenge' },
         openatom2025: { zh: '第二届开放原子大赛 (Tecorigin算子开发任务挑战赛)', en: '2nd OpenAtom Competition (Tecorigin Operator Development Challenge)' },
