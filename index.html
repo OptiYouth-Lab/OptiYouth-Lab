@@ -121,7 +121,7 @@
             z-index: 3;
             flex: 1;
             height: 600px;
-            left: 80px;
+            left: 60px;
         }
         /* 磨砂卡片浅蓝通透质感 */
         .glass-card {
@@ -237,7 +237,7 @@
             display: flex !important;
             justify-content: space-between !important;
             align-items: center !important;
-            padding: 20px 60px !important;
+            padding: 20px clamp(24px, 3.5vw, 60px) !important;
             background: #192b45 !important;
             border-bottom: none !important;
             box-sizing: border-box !important;
@@ -281,7 +281,7 @@
                 .nav .nav-links a {
                     color: #fff !important;
                     text-decoration: none !important;
-                    margin-left: 22px !important;
+                    margin-left: clamp(10px, 1.5vw, 22px) !important;
                     font-size: 15px !important;
                     opacity: 0.9 !important;
                     font-weight: 400 !important;
@@ -292,7 +292,7 @@
                         color: #fff !important;
                     }
 
-        @media(max-width:900px) {
+        @media(max-width:1160px) {
             .nav {
                 padding: 18px 24px !important;
             }
@@ -334,7 +334,7 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.15);
         }
     
-/* ---- 移动端汉堡菜单（仅 <=900px） ---- */
+/* ---- 移动端汉堡菜单 ---- */
 .nav-toggle {
     display: none;
     flex-direction: column;
@@ -357,7 +357,7 @@
     border-radius: 2px;
     transition: 0.3s;
 }
-@media(max-width:900px) {
+@media(max-width:1160px) {
     .nav-toggle { display: flex !important; }
     .nav {
         position: relative !important;
@@ -376,7 +376,7 @@
     .nav-links.open {
         display: flex !important;
     }
-    .nav-links a {
+    .nav .nav-links a {
         margin-left: 0 !important;
         padding: 10px 0 !important;
         border-bottom: 1px solid rgba(255,255,255,0.08) !important;
@@ -456,7 +456,7 @@
         </button>
 
         <div class="nav-links">
-            <a href="subpage/subpages/overview.html" data-i18n="nav.links.overview">团队起源</a>
+            <a href="subpage/subpages/overview.html" data-i18n="nav.links.overview">走进优化少年</a>
             <a href="subpage/subpages/leader.html" data-i18n="nav.links.leader">负责人</a>
             <a href="subpage/subpages/member.html" data-i18n="nav.links.member">团队成员</a>
             <a href="subpage/subpages/direction.html" data-i18n="nav.links.direction">研究方向</a>
@@ -477,7 +477,7 @@
             <h2 data-i18n="index.heroSub">面向稀疏计算、类脑计算、HPC/AI应用软件性能优化的团队</h2>
             <p data-i18n="index.heroDesc">我们以国家级科研项目、高质量学术论文和学科竞赛为牵引，聚焦稀疏数值计算、HPC/AI应用软件、类脑芯片软件栈与大模型推理引擎优化，培养能够解决真实系统性能问题的青年人才。</p>
             <div class="btn-group">
-                <a class="btn-origin" href="subpage/subpages/overview.html" data-i18n="index.btnOrigin">了解起源</a>
+                <a class="btn-origin" href="subpage/subpages/overview.html" data-i18n="index.btnOrigin">走进优化少年</a>
                 <a class="btn-comp" href="subpage/subpages/competition.html" data-i18n="index.btnComp">查看竞赛成果</a>
             </div>
         </div>

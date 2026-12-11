@@ -6,8 +6,9 @@ const i18nData = {
     nav: {
         brand: { zh: 'OptiYouth HPC Lab', en: 'OptiYouth HPC Lab' },
         brandSub: { zh: '青海大学', en: 'Qinghai University' },
+        menu: { zh: '菜单', en: 'Menu' },
         links: {
-            overview: { zh: '团队起源', en: 'Origin' },
+            overview: { zh: '走进优化少年', en: 'About' },
             leader: { zh: '负责人', en: 'Leader' },
             member: { zh: '团队成员', en: 'Team' },
             direction: { zh: '研究方向', en: 'Research' },
@@ -16,7 +17,7 @@ const i18nData = {
             awards: { zh: '奖励荣誉', en: 'Awards' },
             academic: { zh: '学术服务', en: 'Academic Services' },
             collaboration: { zh: '合作交流', en: 'Collaboration' },
-            building: { zh: '团队建设', en: 'Join Us' }
+            building: { zh: '团队建设', en: 'Team Development' }
         }
     },
 
@@ -31,7 +32,7 @@ const i18nData = {
             zh: '我们以国家级科研项目、高质量学术论文和学科竞赛为牵引，聚焦稀疏数值计算、HPC/AI应用软件、类脑芯片软件栈与大模型推理引擎优化，培养能够解决真实系统性能问题的青年人才。',
             en: 'Driven by national research projects, top-tier publications, and competitions, we focus on sparse numerical computing, HPC/AI software stacks, neuromorphic chip software, and LLM inference engine optimization, cultivating young talents who can solve real-world system performance challenges.'
         },
-        btnOrigin: { zh: '了解起源', en: 'Our Origin' },
+        btnOrigin: { zh: '走进优化少年', en: 'Meet OptiYouth' },
         btnComp: { zh: '查看竞赛成果', en: 'Competition Achievements' },
         cardHpc: { zh: 'HPC', en: 'HPC' },
         cardHpcSub: { zh: '并行 · 可扩展 · 高效', en: 'Parallel · Scalable · Efficient' },
@@ -49,7 +50,55 @@ const i18nData = {
 
     // ---------- 团队起源 overview.html ----------
     overview: {
-        
+        heading: { zh: '走进优化少年', en: 'Meet OptiYouth' },
+        pageTitle: { zh: '走进优化少年 | OptiYouth HPC Lab', en: 'Meet OptiYouth | OptiYouth HPC Lab' },
+        affiliation: { zh: '青海大学 · 计算机技术与应用学院', en: 'Qinghai University · School of Computer Technology and Applications' },
+        intro: {
+            zh: '优化少年是一支由边浩东老师指导、本科生和硕士研究生共同参与的高性能计算团队。我们围绕稀疏数值计算、HPC 与 AI 软件性能优化、类脑计算开展研究与工程实践。',
+            en: 'OptiYouth is a high-performance computing team of undergraduate and master’s students advised by Dr. Haodong Bian. Our research and engineering work covers sparse numerical computing, performance optimization for HPC and AI software, and brain-inspired computing.'
+        },
+        moments: { zh: '赛事精彩瞬间', en: 'Competition Highlights' },
+        timeline: { zh: '竞赛时间线', en: 'Competition Timeline' },
+        photoSource: { zh: '照片来源 ↗', en: 'Photo source ↗' },
+        previousPhoto: { zh: '上一张', en: 'Previous photo' },
+        nextPhoto: { zh: '下一张', en: 'Next photo' },
+        huaweiContestAlt: { zh: '优化少年队员在华为 ICT 大赛现场操作电脑', en: 'OptiYouth team members working on laptops at the Huawei ICT Competition' },
+        huaweiContestTitle: { zh: '华为 ICT 参赛现场', en: 'On the Floor at Huawei ICT' },
+        huaweiContestCaption: {
+            zh: '优化少年队参加第十届华为 ICT 大赛中国总决赛挑战赛，围绕国产算力平台开展计算与算子优化。',
+            en: 'At the 10th Huawei ICT Competition China Finals, OptiYouth worked on computing and operator optimization for a Chinese computing platform.'
+        },
+        solverPresentationAlt: { zh: '三张 SolverChallenge26 现场答辩照片', en: 'Three photos of team presentations at the SolverChallenge26 finals' },
+        solverPresentationTitle: { zh: 'SolverChallenge26 现场答辩', en: 'Presenting at SolverChallenge26' },
+        solverPresentationCaption: {
+            zh: '优化少年三支队伍在全国总决赛现场展示各自的求解器算法与性能优化方案。',
+            en: 'Three OptiYouth teams presented their solver algorithms and performance optimizations at the national finals.'
+        },
+        ccfAwardAlt: { zh: '第三届 CCF 算力网系统与应用大赛颁奖台', en: 'The awards stage at the third CCF Computing Power Network Systems and Applications Competition' },
+        ccfAwardTitle: { zh: 'CCF 大赛颁奖', en: 'CCF Competition Awards' },
+        ccfAwardCaption: {
+            zh: '优化少年队获第三届 CCF 算力网系统与应用大赛全国二等奖。',
+            en: 'OptiYouth won a national second prize at the third CCF Computing Power Network Systems and Applications Competition.'
+        },
+        solverGroupAlt: { zh: '青海大学师生在 SolverChallenge26 全国总决赛现场合影', en: 'Qinghai University students and faculty posing together at the SolverChallenge26 national finals' },
+        solverGroupTitle: { zh: 'SolverChallenge26 师生合影', en: 'SolverChallenge26 Group Photo' },
+        solverGroupCaption: {
+            zh: '青海大学师生在 SolverChallenge26 全国总决赛现场合影留念。',
+            en: 'Qinghai University students and faculty together at the SolverChallenge26 national finals.'
+        },
+        huaweiAwardAlt: { zh: '华为 ICT 大赛中国总决赛挑战赛颁奖现场', en: 'The Challenge Track awards ceremony at the Huawei ICT Competition China Finals' },
+        huaweiAwardTitle: { zh: '华为 ICT 大赛颁奖', en: 'Huawei ICT Competition Awards' },
+        huaweiAwardCaption: {
+            zh: '优化少年队获第十届华为 ICT 大赛中国总决赛挑战赛二等奖。',
+            en: 'OptiYouth won second prize in the Challenge Track at the 10th Huawei ICT Competition China Finals.'
+        },
+        allCompetitions: { zh: '查看全部竞赛成果 ↗', en: 'See all competition results ↗' },
+        solverEvent: { zh: 'SolverChallenge26 全国总决赛', en: 'SolverChallenge26 National Finals' },
+        solverResult: { zh: '优化少年三支队伍获得二等奖 1 项、三等奖 2 项。', en: 'Three OptiYouth teams earned one second prize and two third prizes.' },
+        ccfEvent: { zh: '第三届 CCF 算力网系统与应用大赛', en: '3rd CCF Computing Power Network Systems and Applications Competition' },
+        ccfResult: { zh: '优化少年队获得全国二等奖。', en: 'OptiYouth won a national second prize.' },
+        huaweiEvent: { zh: '第十届华为 ICT 大赛中国总决赛', en: '10th Huawei ICT Competition China Finals' },
+        huaweiResult: { zh: '优化少年队获得挑战赛二等奖。', en: 'OptiYouth won second prize in the Challenge Track.' },
         title: { zh: '团队起源', en: 'Origin Story' },
         p1: {
             zh: '从一个人的代码痴迷，到一群少年的并肩奔赴，OptiYouth HPC Lab 的故事，是一场从未熄灭的"优化"热血长征。',
@@ -158,6 +207,8 @@ member: {
     direction: {
         enTitle: { zh: 'RESEARCH DIRECTIONS', en: 'RESEARCH DIRECTIONS' },
         title: { zh: '团队研究方向', en: 'Research Directions' },
+        panaLink: { zh: '查看 PANA 成果', en: 'View PANA' },
+        gwbpLink: { zh: '查看 GWBP 成果', en: 'View GWBP' },
         card1Title: { zh: '稀疏数值计算性能优化', en: 'Sparse Numerical Computing Optimization' },
         card1Desc: {
             zh: '面向 SpMV、迭代求解器、稀疏矩阵存储格式与负载均衡等问题，研究数据布局、SIMD、多核并行与运行时自适应优化方法。',
@@ -184,6 +235,9 @@ member: {
     research: {
         title: { zh: '科研项目与学术成果', en: 'Research Projects & Publications' },
         subDesc: { zh: '重点项目和代表性论文', en: 'Key Projects and Representative Papers' },
+        paperLink: { zh: '论文 DOI', en: 'Paper DOI' },
+        codeLink: { zh: '源代码', en: 'Source Code' },
+        runLink: { zh: '运行说明', en: 'Build and Run' },
         projectsLabel: { zh: 'PROJECTS', en: 'PROJECTS' },
         projectsTitle: { zh: '科研项目', en: 'Research Projects' },
         projectsDesc: {
@@ -406,6 +460,16 @@ function updateUI() {
             }
         }
     });
+
+    for (const attribute of ['alt', 'aria-label']) {
+        const translationAttribute = 'data-i18n-' + attribute;
+        document.querySelectorAll('[' + translationAttribute + ']').forEach(el => {
+            const value = getNestedValue(i18nData, el.getAttribute(translationAttribute));
+            if (value && value[currentLang] !== undefined) {
+                el.setAttribute(attribute, value[currentLang]);
+            }
+        });
+    }
 
     // 特殊处理：首页中间的卡片列表（数组形式）
     document.querySelectorAll('[data-i18n-list]').forEach(el => {
