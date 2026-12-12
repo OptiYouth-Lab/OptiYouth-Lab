@@ -5,9 +5,10 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link href="../styles.css" rel="stylesheet"/>
-<title data-i18n="overview.pageTitle">走进优化少年 | OptiYouth HPC Lab</title>
+<title data-i18n="overview.pageTitle">团队概况 | OptiYouth HPC Lab</title>
 <link href="../image-preview.css" rel="stylesheet"/>
 <link href="../overview.css" rel="stylesheet"/>
+<link href="../site-footer.css" rel="stylesheet"/>
 </head>
 <body>
     <!-- 导航栏（已添加语言切换按钮） -->
@@ -38,7 +39,7 @@
         </button>
 
         <div class="nav-links" id="overview-nav-links">
-            <a href="../../subpage/subpages/overview.html" aria-current="page" data-i18n="nav.links.overview">走进优化少年</a>
+            <a href="../../subpage/subpages/overview.html" aria-current="page" data-i18n="nav.links.overview">团队概况</a>
             <a href="../../subpage/subpages/leader.html" data-i18n="nav.links.leader">负责人</a>
             <a href="../../subpage/subpages/member.html" data-i18n="nav.links.member">团队成员</a>
             <a href="../../subpage/subpages/direction.html" data-i18n="nav.links.direction">研究方向</a>
@@ -55,11 +56,10 @@
         <section class="overview-intro" aria-labelledby="overview-title">
             <div>
                 <p class="overview-affiliation" data-i18n="overview.affiliation">青海大学 · 计算机技术与应用学院</p>
-                <h1 id="overview-title" data-i18n="overview.heading">走进优化少年</h1>
+                <h1 id="overview-title" data-i18n="overview.heading">团队概况</h1>
                 <p class="overview-lead" data-i18n="overview.intro">优化少年是一支由边浩东老师指导、本科生和硕士研究生共同参与的高性能计算团队。我们围绕稀疏数值计算、HPC 与 AI 软件性能优化、类脑计算开展研究与工程实践。</p>
                 <div class="overview-jumps">
                     <a href="#moments"><span data-i18n="overview.moments">赛事精彩瞬间</span> <span aria-hidden="true">↓</span></a>
-                    <a href="#timeline"><span data-i18n="overview.timeline">竞赛时间线</span> <span aria-hidden="true">↓</span></a>
                 </div>
             </div>
             <div class="overview-quick-links">
@@ -104,6 +104,7 @@
         <section id="moments" class="overview-content-section competition-moments" aria-labelledby="moments-title">
             <div class="overview-section-heading">
                 <h2 id="moments-title" data-i18n="overview.moments">赛事精彩瞬间</h2>
+                <a href="competition.html" data-i18n="overview.allCompetitions">查看全部竞赛成果 ↗</a>
             </div>
             <div class="moments-gallery" data-moments-gallery>
                 <div id="moment-slides" class="moment-slides">
@@ -174,39 +175,10 @@
             </div>
         </section>
 
-        <section id="timeline" class="overview-content-section" aria-labelledby="timeline-title">
-            <div class="overview-section-heading">
-                <h2 id="timeline-title" data-i18n="overview.timeline">竞赛时间线</h2>
-                <a href="competition.html" data-i18n="overview.allCompetitions">查看全部竞赛成果 ↗</a>
-            </div>
-            <ol class="overview-timeline">
-                <li>
-                    <time datetime="2026-11">2026.11</time>
-                    <div>
-                        <h3><a href="https://cs.qhu.edu.cn/xkjs/8426abde8c834fdea4fecb191fbc0e27.htm" target="_blank" rel="noopener noreferrer" data-i18n="overview.solverEvent">SolverChallenge26 全国总决赛</a></h3>
-                        <p data-i18n="overview.solverResult">优化少年三支队伍获得二等奖 1 项、三等奖 2 项。</p>
-                    </div>
-                </li>
-                <li>
-                    <time datetime="2026-07">2026.07</time>
-                    <div>
-                        <h3><a href="https://cs.qhu.edu.cn/xkjs/f25b727001994d1b8a387ebdb1a3dfed.htm" target="_blank" rel="noopener noreferrer" data-i18n="overview.ccfEvent">第三届 CCF 算力网系统与应用大赛</a></h3>
-                        <p data-i18n="overview.ccfResult">优化少年队获得全国二等奖。</p>
-                    </div>
-                </li>
-                <li>
-                    <time datetime="2026-04">2026.04</time>
-                    <div>
-                        <h3><a href="https://cs.qhu.edu.cn/xkjs/857f6156840442fe81a41e78c1fdd6f7.htm" target="_blank" rel="noopener noreferrer" data-i18n="overview.huaweiEvent">第十届华为 ICT 大赛中国总决赛</a></h3>
-                        <p data-i18n="overview.huaweiResult">优化少年队获得挑战赛二等奖。</p>
-                    </div>
-                </li>
-            </ol>
-        </section>
     </main>
 
     <!-- 页脚 -->
-    <footer class="footer">
+    <footer class="footer site-footer">
         <div class="container footer-inner">
             <div>
                 <strong data-i18n="footer.brand">OptiYouth HPC Lab</strong>

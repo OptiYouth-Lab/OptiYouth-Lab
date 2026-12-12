@@ -130,6 +130,7 @@
 </style>
     <link rel="stylesheet" href="../image-preview.css">
     <script src="../image-preview.js" defer></script>
+<link href="../site-footer.css" rel="stylesheet"/>
 </head>
 <body>
 <!-- 导航栏 -->
@@ -159,7 +160,7 @@
         </button>
 
     <div class="nav-links">
-        <a href="../../subpage/subpages/overview.html" data-i18n="nav.links.overview">团队起源</a>
+        <a href="../../subpage/subpages/overview.html" data-i18n="nav.links.overview">团队概况</a>
         <a href="../../subpage/subpages/leader.html" data-i18n="nav.links.leader">负责人</a>
         <a href="../../subpage/subpages/member.html" data-i18n="nav.links.member">团队成员</a>
         <a href="../../subpage/subpages/direction.html" data-i18n="nav.links.direction">研究方向</a>
@@ -286,13 +287,34 @@
 </div>
 </div>
 
+<section class="member-group" aria-labelledby="undergraduate-alumni">
+<h3 id="undergraduate-alumni" data-i18n="member.alumniTitle">已毕业本科生</h3>
+<div class="member-grid">
+
+<article class="member-card">
+<img alt="吴匡正" src="../assets/images/wukuangzheng.jpg"/>
+<div class="member-body">
+<h4 data-i18n="member.names.wu">吴匡正</h4>
+<p class="member-grade" data-i18n="member.wuCohort">2022级本科生</p>
+<p class="member-destination" data-i18n="member.wuDestination">毕业去向：大连理工大学</p>
+<div class="member-pill-row">
+<span class="member-pill" data-i18n="member.pill.algorithm">算法</span>
+<span class="member-pill" data-i18n="member.pill.solver">求解器</span>
+<span class="member-pill" data-i18n="member.pill.parallel">并行计算</span>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
 </div>
 </div>
 </section>
 </main>
 
 <!-- 页脚 -->
-<footer class="footer">
+<footer class="footer site-footer">
 <div class="container footer-inner">
 <div>
 <strong data-i18n="footer.brand">OptiYouth HPC Lab</strong>
