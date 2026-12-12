@@ -145,8 +145,7 @@
 }
 
 .overview-section-heading a:hover,
-.moment-slide figcaption a:hover,
-.overview-timeline h3 a:hover {
+.moment-slide figcaption a:hover {
     text-decoration: underline;
     text-underline-offset: .2em;
 }
@@ -213,8 +212,7 @@
     padding: clamp(18px, 3vw, 36px);
 }
 
-.moment-slide time,
-.overview-timeline time {
+.moment-slide time {
     color: #3a5675;
     font-size: 14px;
     font-variant-numeric: tabular-nums;
@@ -307,51 +305,6 @@
     font-size: 14px;
     font-variant-numeric: tabular-nums;
     font-weight: 700;
-}
-
-.overview-timeline {
-    margin: 0;
-    padding: 0 clamp(16px, 3vw, 36px);
-    list-style: none;
-    border: 1px solid #dbe2ec;
-    border-radius: 16px;
-    background: #fff;
-}
-
-.overview-timeline li {
-    position: relative;
-    display: grid;
-    grid-template-columns: 83px minmax(0, 1fr);
-    gap: 15px;
-    padding: 20px 0 20px 24px;
-    border-bottom: 1px solid #e3e9f1;
-}
-
-.overview-timeline li::before {
-    position: absolute;
-    top: 30px;
-    left: 0;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #bc974f;
-    content: "";
-}
-
-.overview-timeline li:last-child {
-    border-bottom: 0;
-}
-
-.overview-timeline h3 {
-    margin: 0;
-    color: #142a43;
-    font-size: clamp(16px, 1.65vw, 20px);
-    line-height: 1.4;
-}
-
-.overview-timeline p {
-    margin: 4px 0 0;
-    color: #4d5e74;
 }
 
 .overview-story-layout {
@@ -535,15 +488,6 @@
         width: 42px;
     }
 
-    .overview-timeline li {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 4px;
-        padding-left: 17px;
-    }
-
-    .overview-timeline li::before {
-        top: 28px;
-    }
 }
 
 @media (max-width: 400px) {

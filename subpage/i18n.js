@@ -8,7 +8,7 @@ const i18nData = {
         brandSub: { zh: '青海大学', en: 'Qinghai University' },
         menu: { zh: '菜单', en: 'Menu' },
         links: {
-            overview: { zh: '走进优化少年', en: 'About' },
+            overview: { zh: '团队概况', en: 'Overview' },
             leader: { zh: '负责人', en: 'Leader' },
             member: { zh: '团队成员', en: 'Team' },
             direction: { zh: '研究方向', en: 'Research' },
@@ -32,7 +32,7 @@ const i18nData = {
             zh: '我们以国家级科研项目、高质量学术论文和学科竞赛为牵引，聚焦稀疏数值计算、HPC/AI应用软件、类脑芯片软件栈与大模型推理引擎优化，培养能够解决真实系统性能问题的青年人才。',
             en: 'Driven by national research projects, top-tier publications, and competitions, we focus on sparse numerical computing, HPC/AI software stacks, neuromorphic chip software, and LLM inference engine optimization, cultivating young talents who can solve real-world system performance challenges.'
         },
-        btnOrigin: { zh: '走进优化少年', en: 'Meet OptiYouth' },
+        btnOrigin: { zh: '团队概况', en: 'Team Overview' },
         btnComp: { zh: '查看竞赛成果', en: 'Competition Achievements' },
         cardHpc: { zh: 'HPC', en: 'HPC' },
         cardHpcSub: { zh: '并行 · 可扩展 · 高效', en: 'Parallel · Scalable · Efficient' },
@@ -50,15 +50,14 @@ const i18nData = {
 
     // ---------- 团队起源 overview.html ----------
     overview: {
-        heading: { zh: '走进优化少年', en: 'Meet OptiYouth' },
-        pageTitle: { zh: '走进优化少年 | OptiYouth HPC Lab', en: 'Meet OptiYouth | OptiYouth HPC Lab' },
+        heading: { zh: '团队概况', en: 'Team Overview' },
+        pageTitle: { zh: '团队概况 | OptiYouth HPC Lab', en: 'Team Overview | OptiYouth HPC Lab' },
         affiliation: { zh: '青海大学 · 计算机技术与应用学院', en: 'Qinghai University · School of Computer Technology and Applications' },
         intro: {
             zh: '优化少年是一支由边浩东老师指导、本科生和硕士研究生共同参与的高性能计算团队。我们围绕稀疏数值计算、HPC 与 AI 软件性能优化、类脑计算开展研究与工程实践。',
             en: 'OptiYouth is a high-performance computing team of undergraduate and master’s students advised by Dr. Haodong Bian. Our research and engineering work covers sparse numerical computing, performance optimization for HPC and AI software, and brain-inspired computing.'
         },
         moments: { zh: '赛事精彩瞬间', en: 'Competition Highlights' },
-        timeline: { zh: '竞赛时间线', en: 'Competition Timeline' },
         photoSource: { zh: '照片来源 ↗', en: 'Photo source ↗' },
         previousPhoto: { zh: '上一张', en: 'Previous photo' },
         nextPhoto: { zh: '下一张', en: 'Next photo' },
@@ -93,12 +92,6 @@ const i18nData = {
             en: 'OptiYouth won second prize in the Challenge Track at the 10th Huawei ICT Competition China Finals.'
         },
         allCompetitions: { zh: '查看全部竞赛成果 ↗', en: 'See all competition results ↗' },
-        solverEvent: { zh: 'SolverChallenge26 全国总决赛', en: 'SolverChallenge26 National Finals' },
-        solverResult: { zh: '优化少年三支队伍获得二等奖 1 项、三等奖 2 项。', en: 'Three OptiYouth teams earned one second prize and two third prizes.' },
-        ccfEvent: { zh: '第三届 CCF 算力网系统与应用大赛', en: '3rd CCF Computing Power Network Systems and Applications Competition' },
-        ccfResult: { zh: '优化少年队获得全国二等奖。', en: 'OptiYouth won a national second prize.' },
-        huaweiEvent: { zh: '第十届华为 ICT 大赛中国总决赛', en: '10th Huawei ICT Competition China Finals' },
-        huaweiResult: { zh: '优化少年队获得挑战赛二等奖。', en: 'OptiYouth won second prize in the Challenge Track.' },
         title: { zh: '团队起源', en: 'Origin Story' },
         p1: {
             zh: '从一个人的代码痴迷，到一群少年的并肩奔赴，OptiYouth HPC Lab 的故事，是一场从未熄灭的"优化"热血长征。',
@@ -172,6 +165,9 @@ member: {
     title: { zh: '团队成员', en: 'Team Members' },
     gradTitle: { zh: '研究生', en: 'Graduate Students' },
     undergradTitle: { zh: '本科生', en: 'Undergraduate Students' },
+    alumniTitle: { zh: '已毕业本科生', en: 'Undergraduate Alumni' },
+    wuCohort: { zh: '2022级本科生', en: 'Undergraduate Cohort of 2022' },
+    wuDestination: { zh: '毕业去向：大连理工大学', en: 'After graduation: Dalian University of Technology' },
     grad1: { zh: '2024级硕士研究生', en: 'Master Student, Class of 2024' },
     grad2: { zh: '2025级硕士研究生', en: 'Master Student, Class of 2025' },
     grad3: { zh: '2026级硕士研究生', en: 'Master Student, Class of 2026' },
@@ -184,6 +180,7 @@ member: {
         xue: { zh: '薛凤', en: 'Feng Xue' },
         wangziling: { zh: '王子林', en: 'Zilin Wang' },
         miao: { zh: '缪弘博', en: 'Hongbo Miao' },
+        wu: { zh: '吴匡正', en: 'Kuangzheng Wu' },
         wang: { zh: '王佳', en: 'Jia Wang' },
         liuchengqing: { zh: '刘成庆', en: 'Chengqing Liu' },
         chen: { zh: '陈佳乐', en: 'Jiale Chen' },
@@ -515,4 +512,16 @@ document.addEventListener('DOMContentLoaded', function() {
     // 首次渲染
     updateUI();
     updateLangButtons();
+
+    const footer = document.querySelector('.site-footer');
+    if (footer) {
+        const updateFooterHeight = () => {
+            const height = Math.ceil(footer.getBoundingClientRect().height);
+            document.documentElement.style.setProperty('--site-footer-height', height + 'px');
+        };
+        updateFooterHeight();
+        if (typeof ResizeObserver !== 'undefined') {
+            new ResizeObserver(updateFooterHeight).observe(footer);
+        }
+    }
 });
