@@ -23,6 +23,7 @@
 .nav .nav-links {
     align-items: center;
     gap: clamp(10px, 1.25vw, 20px);
+    font-size: 15px;
     white-space: nowrap;
 }
 
@@ -384,7 +385,7 @@
     outline-offset: -4px;
 }
 
-@media (max-width: 1160px) {
+@media (max-width: 1280px) {
     .nav {
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
