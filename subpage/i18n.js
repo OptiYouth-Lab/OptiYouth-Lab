@@ -524,16 +524,4 @@ document.addEventListener('DOMContentLoaded', function() {
     // 首次渲染
     updateUI();
     updateLangButtons();
-
-    const footer = document.querySelector('.site-footer');
-    if (footer) {
-        const updateFooterHeight = () => {
-            const height = Math.ceil(footer.getBoundingClientRect().height);
-            document.documentElement.style.setProperty('--site-footer-height', height + 'px');
-        };
-        updateFooterHeight();
-        if (typeof ResizeObserver !== 'undefined') {
-            new ResizeObserver(updateFooterHeight).observe(footer);
-        }
-    }
 });
