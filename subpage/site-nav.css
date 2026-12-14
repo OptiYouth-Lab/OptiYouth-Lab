@@ -1,0 +1,169 @@
+.nav,
+.nav * {
+    box-sizing: border-box;
+}
+
+.nav {
+    position: relative;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px clamp(24px, 3.4vw, 60px);
+    background: #192b45;
+    color: #fff;
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+}
+
+.nav-branding,
+.nav .brand {
+    display: flex;
+    align-items: center;
+}
+
+.nav .brand {
+    flex-shrink: 0;
+    gap: 10px;
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav .brand-mark {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+}
+
+.nav .brand-mark svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: clamp(10px, 1.25vw, 22px);
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.nav-links a {
+    color: inherit;
+    text-decoration: none;
+    opacity: .9;
+}
+
+.nav-links a:hover,
+.nav-links [aria-current="page"] {
+    color: #f8cf6e;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+.lang-switch {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 4px;
+    margin-left: 18px;
+}
+
+.lang-switch button {
+    padding: 6px 16px;
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, .06);
+    color: #c6e0ff;
+    line-height: 1.35;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .3px;
+    cursor: pointer;
+}
+
+.lang-switch button:hover {
+    background: rgba(255, 255, 255, .12);
+}
+
+.lang-switch button.active {
+    border-color: #fff;
+    background: #fff;
+    color: #0a2545;
+    font-weight: 600;
+}
+
+.nav :focus-visible {
+    outline: 2px solid #f8cf6e;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1360px) {
+    .nav {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        padding: 18px clamp(16px, 3.4vw, 48px);
+    }
+
+    .nav-toggle {
+        display: grid;
+        place-content: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        padding: 6px;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .nav-toggle span {
+        width: 23px;
+        height: 2px;
+        border-radius: 1px;
+        background: #fff;
+    }
+
+    .nav-links {
+        display: none;
+        grid-column: 1 / -1;
+    }
+
+    .nav-links.open {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4px 16px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(255, 255, 255, .12);
+        white-space: normal;
+    }
+
+    .nav-links a {
+        padding: 7px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav {
+        gap: 4px;
+        padding-inline: 12px;
+    }
+
+    .nav-branding {
+        flex-wrap: wrap;
+        gap: 5px 8px;
+    }
+
+    .lang-switch {
+        margin-left: 0;
+    }
+
+    .lang-switch button {
+        padding-inline: 10px;
+    }
+}
